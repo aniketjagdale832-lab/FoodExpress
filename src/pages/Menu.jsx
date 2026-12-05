@@ -24,9 +24,16 @@ const Menu = () => {
 
     const allMenu = [...Pizza, ...Burger, ...Sandwich, ...Momos, ...Paratha, ...Biryanis, ...Cakes, ...IceCreams, ...FrenchFries];
 
-    const handleSearch  =() =>{
+    const handleSearch  =(e) =>{
         setSearch(searchRef.current.value.trim().toLowerCase());
         setsearchClicked(true);
+       
+    }
+
+    const handleKeyDown = (e) => {
+        if (e.key === "Enter") {
+            handleSearch();
+        }
     }
 
     useEffect(() => {
@@ -74,7 +81,7 @@ const Menu = () => {
                                 <input
                                     type="text"
                                     className="form-control"
-                                    placeholder="Search your favorite food..." ref={searchRef} />
+                                    placeholder="Search your favorite food..." ref={searchRef} onKeyDown={handleKeyDown} />
 
                                 <button type="submit" className="btn btn-warning" onClick={handleSearch}>
                                     Search
