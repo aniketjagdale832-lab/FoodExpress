@@ -6,7 +6,7 @@ const FrenchFriesCart = () => {
     
     return (
         <>
-           <ProductMenu title="FrenchFries" /> 
+           <ProductMenu title="FrenchFries" product={FrenchFries}/> 
         </>
     )
 }
