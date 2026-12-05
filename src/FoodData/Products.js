@@ -445,7 +445,7 @@ export const Biryanis = [
     name: "Veg Biryani",
     type: true,
     description: "Delicious basmati rice cooked with fresh vegetables and aromatic spices.",
-    img: "./image/biryani-img/veg-biryani.png",
+    img: "/image/biryani-img/veg-biryani.png",
     price: 149
   },
   {
@@ -453,7 +453,7 @@ export const Biryanis = [
     name: "Paneer Biryani",
     type: true,
     description: "Flavorful biryani prepared with soft paneer cubes, basmati rice, and spices.",
-    img: "./image/biryani-img/paneer-biryani.png",
+    img: "/image/biryani-img/paneer-biryani.png",
     price: 179
   },
   {
@@ -461,7 +461,7 @@ export const Biryanis = [
     name: "Hyderabadi Veg Biryani",
     type: true,
     description: "Traditional Hyderabadi-style vegetable biryani with rich spices and herbs.",
-    img: "./image/biryani-img/hyderabadi-veg-biryani.png",
+    img: "/image/biryani-img/hyderabadi-veg-biryani.png",
     price: 189
   },
   {
@@ -469,7 +469,7 @@ export const Biryanis = [
     name: "Chicken Biryani",
     type: false,
     description: "Juicy chicken pieces layered with fragrant basmati rice and flavorful spices.",
-    img: "./image/biryani-img/chicken-biryani.jpg",
+    img: "/image/biryani-img/chicken-biryani.jpg",
     price: 219
   },
   {
@@ -477,7 +477,7 @@ export const Biryanis = [
     name: "Hyderabadi Chicken Biryani",
     type: false,
     description: "Authentic-style chicken biryani cooked with aromatic spices and fresh herbs.",
-    img: "./image/biryani-img/hyderabadi-chicken-biryani.png",
+    img: "/image/biryani-img/hyderabadi-chicken-biryani.png",
     price: 249
   },
   {
@@ -485,7 +485,7 @@ export const Biryanis = [
     name: "Mutton Biryani",
     type: false,
     description: "Tender mutton pieces cooked with basmati rice, caramelized onions, and spices.",
-    img: "./image/biryani-img/mutton-biryani.png",
+    img: "/image/biryani-img/mutton-biryani.png",
     price: 299
   },
   {
@@ -493,7 +493,7 @@ export const Biryanis = [
     name: "Egg Biryani",
     type: false,
     description: "Boiled eggs served with spiced basmati rice, onions, and aromatic masala.",
-    img: "./image/biryani-img/egg-biryani.png",
+    img: "/image/biryani-img/egg-biryani.png",
     price: 169
   },
   {
@@ -501,7 +501,7 @@ export const Biryanis = [
     name: "Chicken Dum Biryani",
     type: false,
     description: "Slow-cooked chicken and basmati rice sealed together to retain rich flavors.",
-    img: "./image/biryani-img/chicken-dum-biryani.png",
+    img: "/image/biryani-img/chicken-dum-biryani.png",
     price: 269
   }
 ]
@@ -514,7 +514,7 @@ export const Shawarma = [
     name: "Veg Shawarma",
     type: true,
     description: "Fresh vegetables, crunchy lettuce, and creamy garlic sauce wrapped in soft pita bread.",
-    img: "./image/shawarma-img/veg-shawarma.png",
+    img: "/image/shawarma-img/veg-shawarma.png",
     price: 99
   },
   {
@@ -522,7 +522,7 @@ export const Shawarma = [
     name: "Paneer Shawarma",
     type: true,
     description: "Spiced paneer cubes, fresh vegetables, and mint sauce wrapped in soft flatbread.",
-    img: "./image/shawarma-img/paneer-shawarma.png",
+    img: "/image/shawarma-img/paneer-shawarma.png",
     price: 129
   },
   {
@@ -530,7 +530,7 @@ export const Shawarma = [
     name: "Falafel Shawarma",
     type: true,
     description: "Crispy falafel balls with fresh lettuce, tomatoes, and creamy tahini sauce.",
-    img: "./image/shawarma-img/falafel-shawarma.png",
+    img: "/image/shawarma-img/falafel-shawarma.png",
     price: 119
   },
   {
@@ -538,7 +538,7 @@ export const Shawarma = [
     name: "Chicken Shawarma",
     type: false,
     description: "Juicy marinated chicken with garlic sauce and fresh vegetables wrapped in pita bread.",
-    img: "./image/shawarma-img/chicken-shawarma.png",
+    img: "/image/shawarma-img/chicken-shawarma.png",
     price: 149
   },
   {
@@ -546,7 +546,7 @@ export const Shawarma = [
     name: "Peri Peri Chicken Shawarma",
     type: false,
     description: "Spicy peri peri chicken with crunchy vegetables and creamy garlic mayonnaise.",
-    img: "./image/shawarma-img/peri-peri-chicken-shawarma.png",
+    img: "/image/shawarma-img/peri-peri-chicken-shawarma.png",
     price: 169
   },
   {
@@ -554,7 +554,7 @@ export const Shawarma = [
     name: "Chicken Cheese Shawarma",
     type: false,
     description: "Tender chicken, melted cheese, fresh vegetables, and garlic sauce in a soft wrap.",
-    img: "./image/shawarma-img/chicken-cheese-shawarma.png",
+    img: "/image/shawarma-img/chicken-cheese-shawarma.png",
     price: 179
   },
   {
@@ -562,7 +562,7 @@ export const Shawarma = [
     name: "Tandoori Chicken Shawarma",
     type: false,
     description: "Smoky tandoori chicken with onions, fresh lettuce, and flavorful mint sauce.",
-    img: "./image/shawarma-img/tandoori-chicken-shawarma.png",
+    img: "/image/shawarma-img/tandoori-chicken-shawarma.png",
     price: 179
   },
   {
@@ -570,7 +570,7 @@ export const Shawarma = [
     name: "Spicy Chicken Shawarma",
     type: false,
     description: "Spicy grilled chicken with hot sauce, crunchy vegetables, and creamy garlic dip.",
-    img: "./image/shawarma-img/spicy-chicken-shawarma.png",
+    img: "/image/shawarma-img/spicy-chicken-shawarma.png",
     price: 159
   }
 ]
@@ -583,7 +583,7 @@ export const  Cakes = [
     name: "Chocolate Cake",
     type: true,
     description: "Rich chocolate cake layered with smooth chocolate cream and chocolate ganache.",
-    img: "./image/cake-img/chocolate-cake.png",
+    img: "/image/cake-img/chocolate-cake.png",
     price: 399
   },
   {
@@ -591,7 +591,7 @@ export const  Cakes = [
     name: "Black Forest Cake",
     type: true,
     description: "Soft chocolate sponge layered with whipped cream, cherries, and chocolate shavings.",
-    img: "./image/cake-img/black-forest-cake.png",
+    img: "/image/cake-img/black-forest-cake.png",
     price: 449
   },
   {
@@ -599,7 +599,7 @@ export const  Cakes = [
     name: "Vanilla Cake",
     type: true,
     description: "Light and fluffy vanilla sponge cake topped with delicious vanilla buttercream.",
-    img: "./image/cake-img/vanilla-cake.png",
+    img: "/image/cake-img/vanilla-cake.png",
     price: 349
   },
   {
@@ -607,7 +607,7 @@ export const  Cakes = [
     name: "Red Velvet Cake",
     type: true,
     description: "Moist red velvet sponge layered with smooth and creamy cream cheese frosting.",
-    img: "./image/cake-img/red-velvet-cake.png",
+    img: "/image/cake-img/red-velvet-cake.png",
     price: 499
   },
   {
@@ -615,7 +615,7 @@ export const  Cakes = [
     name: "Strawberry Cake",
     type: true,
     description: "Fresh strawberry-flavored sponge cake filled with sweet cream and strawberry topping.",
-    img: "./image/cake-img/strawberry-cake.png",
+    img: "/image/cake-img/strawberry-cake.png",
     price: 429
   },
   {
@@ -623,7 +623,7 @@ export const  Cakes = [
     name: "Butterscotch Cake",
     type: true,
     description: "Delicious butterscotch cake with caramel cream and crunchy praline pieces.",
-    img: "./image/cake-img/butterscotch-cake.png",
+    img: "/image/cake-img/butterscotch-cake.png",
     price: 399
   },
   {
@@ -631,7 +631,7 @@ export const  Cakes = [
     name: "Pineapple Cake",
     type: true,
     description: "Soft vanilla sponge filled with pineapple cream and sweet pineapple chunks.",
-    img: "./image/cake-img/pineapple-cake.png",
+    img: "/image/cake-img/pineapple-cake.png",
     price: 379
   },
   {
@@ -639,7 +639,7 @@ export const  Cakes = [
     name: "Eggless Chocolate Truffle Cake",
     type: true,
     description: "Moist eggless chocolate sponge coated with rich chocolate truffle ganache.",
-    img: "./image/cake-img/chocolate-truffle-cake.png",
+    img: "/image/cake-img/chocolate-truffle-cake.png",
     price: 549
   }
 ]
@@ -652,7 +652,7 @@ export const IceCreams = [
     name: "Vanilla Ice Cream",
     type: true,
     description: "Classic creamy vanilla ice cream made with a rich vanilla flavor.",
-    img: "./image/ice-cream-img/vanilla-ice-cream.png",
+    img: "/image/ice-cream-img/vanilla-ice-cream.png",
     price: 79
   },
   {
@@ -660,7 +660,7 @@ export const IceCreams = [
     name: "Chocolate Ice Cream",
     type: true,
     description: "Rich and creamy chocolate ice cream with a delicious cocoa flavor.",
-    img: "./image/ice-cream-img/chocolate-ice-cream.png",
+    img: "/image/ice-cream-img/chocolate-ice-cream.png",
     price: 99
   },
   {
@@ -668,7 +668,7 @@ export const IceCreams = [
     name: "Strawberry Ice Cream",
     type: true,
     description: "Sweet and refreshing strawberry ice cream with a fruity flavor.",
-    img: "./image/ice-cream-img/strawberry-ice-cream.png",
+    img: "/image/ice-cream-img/strawberry-ice-cream.png",
     price: 89
   },
   {
@@ -676,7 +676,7 @@ export const IceCreams = [
     name: "Mango Ice Cream",
     type: true,
     description: "Smooth and creamy mango ice cream bursting with sweet mango flavor.",
-    img: "./image/ice-cream-img/mango-ice-cream.png",
+    img: "/image/ice-cream-img/mango-ice-cream.png",
     price: 99
   },
   {
@@ -684,7 +684,7 @@ export const IceCreams = [
     name: "Butterscotch Ice Cream",
     type: true,
     description: "Creamy butterscotch ice cream with crunchy caramel praline pieces.",
-    img: "./image/ice-cream-img/butterscotch-ice-cream.png",
+    img: "/image/ice-cream-img/butterscotch-ice-cream.png",
     price: 109
   },
   {
@@ -692,7 +692,7 @@ export const IceCreams = [
     name: "Black Currant Ice Cream",
     type: true,
     description: "Delicious creamy ice cream with a tangy black currant flavor.",
-    img: "./image/ice-cream-img/black-currant-ice-cream.png",
+    img: "/image/ice-cream-img/black-currant-ice-cream.png",
     price: 119
   },
   {
@@ -700,7 +700,7 @@ export const IceCreams = [
     name: "Pistachio Ice Cream",
     type: true,
     description: "Rich and creamy pistachio ice cream with a nutty flavor and crunchy pistachios.",
-    img: "./image/ice-cream-img/pistachio-ice-cream.png",
+    img: "/image/ice-cream-img/pistachio-ice-cream.png",
     price: 129
   },
   {
@@ -708,7 +708,7 @@ export const IceCreams = [
     name: "Chocolate Chip Ice Cream",
     type: true,
     description: "Smooth vanilla ice cream loaded with delicious chocolate chips.",
-    img: "./image/ice-cream-img/chocolate-chip-ice-cream.png",
+    img: "/image/ice-cream-img/chocolate-chip-ice-cream.png",
     price: 119
   }
 ];
@@ -721,7 +721,7 @@ export const FrenchFries = [
     name: "Classic French Fries",
     type: true,
     description: "Golden and crispy potato fries lightly seasoned with salt.",
-    img: "./image/fries-img/classic-french-fries.png",
+    img: "/image/fries-img/classic-french-fries.png",
     price: 79
   },
   {
@@ -729,7 +729,7 @@ export const FrenchFries = [
     name: "Peri Peri French Fries",
     type: true,
     description: "Crispy golden fries tossed with spicy and flavorful peri peri seasoning.",
-    img: "./image/fries-img/peri-peri-french-fries.png",
+    img: "/image/fries-img/peri-peri-french-fries.png",
     price: 99
   },
   {
@@ -737,7 +737,7 @@ export const FrenchFries = [
     name: "Cheese French Fries",
     type: true,
     description: "Crispy potato fries topped with creamy and delicious melted cheese sauce.",
-    img: "./image/fries-img/cheese-french-fries.png",
+    img: "/image/fries-img/cheese-french-fries.png",
     price: 119
   },
   {
@@ -745,7 +745,7 @@ export const FrenchFries = [
     name: "Masala French Fries",
     type: true,
     description: "Crunchy French fries coated with spicy Indian masala seasoning.",
-    img: "./image/fries-img/masala-french-fries.png",
+    img: "/image/fries-img/masala-french-fries.png",
     price: 89
   },
   {
@@ -753,7 +753,7 @@ export const FrenchFries = [
     name: "Loaded French Fries",
     type: true,
     description: "Crispy fries loaded with cheese sauce, mayonnaise, and flavorful toppings.",
-    img: "./image/fries-img/loaded-french-fries.png",
+    img: "/image/fries-img/loaded-french-fries.png",
     price: 149
   },
   {
@@ -761,7 +761,7 @@ export const FrenchFries = [
     name: "Garlic French Fries",
     type: true,
     description: "Golden fries seasoned with aromatic garlic, herbs, and a pinch of salt.",
-    img: "./image/fries-img/garlic-french-fries.png",
+    img: "/image/fries-img/garlic-french-fries.png",
     price: 99
   },
   {
@@ -769,7 +769,7 @@ export const FrenchFries = [
     name: "Chilli Cheese French Fries",
     type: true,
     description: "Crispy fries topped with melted cheese and spicy chilli seasoning.",
-    img: "./image/fries-img/chilli-cheese-french-fries.png",
+    img: "/image/fries-img/chilli-cheese-french-fries.png",
     price: 139
   },
   {
@@ -777,7 +777,7 @@ export const FrenchFries = [
     name: "Schezwan French Fries",
     type: true,
     description: "Crunchy fries tossed in spicy Schezwan sauce for a bold, tangy flavor.",
-    img: "./image/fries-img/schezwan-french-fries.png",
+    img: "/image/fries-img/schezwan-french-fries.png",
     price: 119
   }
 ];
