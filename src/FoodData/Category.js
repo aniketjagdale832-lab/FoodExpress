@@ -60,12 +60,12 @@ export const Category =[
         link:'/cakes'
     },
     {
-        img:"",
+        img:"/image/crispy-fries-img.png",
         title:"French Fries",
         link:'/french-fries'
     },
     {
-        img:"",
+        img:"/image/ice-creame-img.png",
         title:"Ice Creame",
         link:'/ice-creame'
     }

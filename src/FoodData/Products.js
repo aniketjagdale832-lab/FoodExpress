@@ -65,7 +65,7 @@ export const AllFoods =[
     },
     {
         name:"Cold Coffee",
-        img:"/image/coffee-img2.png",
+        img:"/image/cold-coffee-img.png",
         veg:true,
         description:"Chilled and creamy cold coffee",
         price:149

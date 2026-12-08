@@ -1,3 +1,4 @@
+import Footer from "./component/Footer";
 import Navbar from "./component/Navbar";
 import {Outlet, ScrollRestoration} from "react-router-dom"
 
@@ -12,6 +13,7 @@ const App = ()=>{
     <ScrollRestoration />
     <Navbar />
     <Outlet />
+    <Footer />
    
 
 
