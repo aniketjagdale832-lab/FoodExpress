@@ -428,10 +428,10 @@ export const Paratha = [
   },
   {
     id: 8,
-    name: "Chicken Paratha",
+    name: "ChickenParatha",
     type: false,
     description: "Flavorful paratha stuffed with spiced minced chicken.",
-    img: "/image/paratha-img/chicken-paratha.png",
+    img: "/image/paratha-img/chicken-paratha3.png",
     price: 149
   }
 ]
